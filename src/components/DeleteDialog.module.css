@@ -1,0 +1,13 @@
+.surface {
+  max-width: 440px;
+}
+
+.btnDelete {
+  background-color: #d13438 !important;
+  border-color: #d13438 !important;
+}
+
+.btnDelete:hover {
+  background-color: #b10e1e !important;
+  border-color: #b10e1e !important;
+}

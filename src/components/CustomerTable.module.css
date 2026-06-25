@@ -1,0 +1,81 @@
+.tableWrapper {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  min-width: 800px;
+}
+
+.headerRow {
+  background-color: #f5f5f5;
+}
+
+.row:hover {
+  background-color: #fafafa;
+}
+
+.colNumber {
+  width: 64px;
+}
+
+.colCompany {
+  width: 180px;
+}
+
+.colName {
+  width: 160px;
+}
+
+.colEmail {
+  width: 200px;
+}
+
+.colPhone {
+  width: 140px;
+}
+
+.colCity {
+  width: 120px;
+}
+
+.colCountry {
+  width: 130px;
+}
+
+.colStatus {
+  width: 90px;
+}
+
+.colActions {
+  width: 80px;
+}
+
+.cellNumber {
+  color: #666;
+  font-size: 13px;
+}
+
+.cellEmail {
+  word-break: break-word;
+  font-size: 13px;
+}
+
+.cellActions {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+}
+
+.deleteBtn {
+  color: #d13438 !important;
+}
+
+.deleteBtn:hover {
+  background-color: #fde7e9 !important;
+}
+
+.empty {
+  padding: 48px;
+  text-align: center;
+}

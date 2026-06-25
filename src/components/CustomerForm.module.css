@@ -1,0 +1,63 @@
+.form {
+  width: 100%;
+}
+
+.row {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+
+.fieldWide {
+  flex: 3;
+}
+
+.fieldNarrow {
+  flex: 1;
+}
+
+.fieldThird {
+  flex: 1;
+}
+
+.dropdown {
+  width: 100%;
+}
+
+/* Ensure all Fluent inputs fill their Field container */
+.row :global(.fui-Input),
+.row :global(.fui-Dropdown) {
+  width: 100%;
+}
+
+.statusSection {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 24px;
+}
+
+.statusLabel {
+  color: #242424;
+}
+
+.globalError {
+  color: #d13438;
+  display: block;
+  margin-bottom: 12px;
+}
+
+@media (max-width: 768px) {
+  .row {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .fieldWide,
+  .fieldNarrow,
+  .fieldThird {
+    flex: unset;
+    width: 100%;
+  }
+}

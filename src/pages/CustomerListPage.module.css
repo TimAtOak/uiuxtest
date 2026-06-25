@@ -1,0 +1,46 @@
+.page {
+  margin-top: 0;
+}
+
+.headerRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.heading {
+  margin: 0;
+}
+
+.toolbarRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.searchBox {
+  min-width: 280px;
+}
+
+.total {
+  color: #888;
+}
+
+.pagination {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 16px;
+}
+
+.pageBtn {
+  min-width: 32px;
+}
+
+.ellipsis {
+  padding: 0 4px;
+  color: #888;
+}

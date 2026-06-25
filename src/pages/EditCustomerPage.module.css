@@ -1,0 +1,36 @@
+.page {
+  width: 100%;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.title {
+  margin: 0 0 4px 0;
+}
+
+.subtitle {
+  display: block;
+  color: #666;
+  margin: 0;
+}
+
+.headerRight {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.formWrapper {
+  max-width: 760px;
+  margin: 0;
+}
+
+.notFound {
+  color: #d13438;
+  margin-bottom: 16px;
+}
